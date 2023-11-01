@@ -1,0 +1,1 @@
+Al presionar en el botón + al elegir la hora de toma, se debe aceptar los permisos para recibir notificaciones, tanto el sonido, vibración, etc. 
