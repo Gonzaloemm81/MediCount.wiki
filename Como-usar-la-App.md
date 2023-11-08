@@ -1,1 +1,1 @@
-Al presionar en el botón + al elegir la hora de toma, se debe aceptar los permisos para recibir notificaciones, tanto el sonido, vibración, etc. 
+Al presionar en el botón + al elegir la hora de toma, se debe aceptar los permisos para recibir notificaciones, hay que presionar en la app MediCount, permitirle el acceso a datos de uso, una vez que se da el acceso, hay que ingresar en configuración/notificaciones de aplicaciones/ingresar en la app MediCount y elegir si recibimos notificaciones como el sonido, vibración, notificaciones flotantes y/0 emergentes, etc. 
